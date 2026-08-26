@@ -1,0 +1,58 @@
+
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>מיני-משחקים — 5 משימות</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header>
+		<h1>מיני-משחקים — עובר שלבים!</h1>
+		<div id="stageInfo">שלב: <span id="stageLabel">קל</span></div>
+		<div id="banner" class="small"></div>
+	</header>
+
+	<main>
+		<section id="menu">
+			<div class="grid">
+				<div class="card" data-game="0">
+					<h3>ניצח את הבוט - איקס עיגול</h3>
+					<div class="status" id="status-0">...</div>
+				</div>
+				<div class="card" data-game="1">
+					<h3>לתפוס את הבננה</h3>
+					<div class="status" id="status-1">...</div>
+				</div>
+				<div class="card" data-game="2">
+					<h3>נצח את הבוט (קליקים)</h3>
+					<div class="status" id="status-2">...</div>
+				</div>
+				<div class="card" data-game="3">
+					<h3>תקלע את הכדור לסל</h3>
+					<div class="status" id="status-3">...</div>
+				</div>
+				<div class="card" data-game="4">
+					<h3>שגר את החללית ללא פגיעה</h3>
+					<div class="status" id="status-4">...</div>
+				</div>
+			</div>
+			<div class="controls">
+				<button id="resetProgress">איפוס התקדמות</button>
+			</div>
+		</section>
+
+		<section id="gameArea" class="hidden">
+			<button id="back">חזרה לתפריט</button>
+			<div id="gameContainer"></div>
+		</section>
+	</main>
+
+	<footer>
+		<small>עבודה מהירה — לחץ על ריבוע כדי להתחיל משחק.</small>
+	</footer>
+
+	<script src="game.js"></script>
+</body>
+</html>
